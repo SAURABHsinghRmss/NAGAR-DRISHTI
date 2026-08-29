@@ -1,0 +1,130 @@
+# =====================================================
+# UrbanMind AI
+# =====================================================
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Database
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# Local PostgreSQL data
+postgres_data/
+
+# Local Qdrant storage
+qdrant_db/
+storage/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Testing
+# ==============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ==============================
+# Build
+# ==============================
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# ==============================
+# Frontend
+# ==============================
+node_modules/
+.next/
+.vite/
+coverage/
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Docker
+# ==============================
+docker-compose.override.yml
+
+# ==============================
+# Python tooling
+# ==============================
+
+.nox/
+.tox/
+.hypothesis/
+.ipynb_checkpoints/
+.pytype/
+.dmypy.json
+dmypy.json
+# ==============================
+# Misc local cache
+# ==============================
+
+.cache/
+tmp/
+# ==============================
+# macOS resource forks
+# ==============================
+
+._*
+# ==============================
+# Python version managers
+# ==============================
+
+.python-version
+
+# ==============================
+# Context Pack
+# ==============================
+NagarDrishti_AI_Context_Pack/
+UrbanMind_AI_Context_Pack.zip
+project_history/
+
+folder_structure.txt

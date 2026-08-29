@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Nagar Drishti</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #10233f;
+      --muted: #50627a;
+      --blue: #1e3a8a;
+      --sky: #eff6ff;
+      --line: #cbd5e1;
+      --yellow: #facc15;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f8fafc;
+      color: var(--ink);
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+    .page { min-height: 100vh; }
+    header {
+      padding: 28px 7vw 72px;
+      background: var(--blue);
+      color: #fff;
+    }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font: 800 1.1rem/1.1 Arial, sans-serif; letter-spacing: .12em; }
+    nav a { color: #fff; font: 700 .78rem Arial, sans-serif; letter-spacing: .1em; }
+    .hero { max-width: 900px; margin: 72px auto 0; }
+    .eyebrow { color: var(--yellow); font: 700 .78rem Arial, sans-serif; letter-spacing: .16em; }
+    h1 { max-width: 820px; margin: 16px 0; font-size: clamp(2.6rem, 7vw, 6rem); line-height: .96; }
+    .hero p { max-width: 650px; color: #dbeafe; font-size: 1.18rem; line-height: 1.7; }
+    main { max-width: 1100px; margin: -36px auto 0; padding: 0 24px 72px; position: relative; }
+    .intro { padding: 30px; background: #fff; border: 2px solid var(--line); box-shadow: 10px 10px 0 var(--yellow); }
+    .intro p { max-width: 800px; color: var(--muted); font-size: 1.1rem; line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
+    article { padding: 24px; background: #fff; border-top: 5px solid var(--blue); border-bottom: 1px solid var(--line); }
+    h2 { margin: 0 0 12px; font-size: 1.35rem; }
+    article p { color: var(--muted); line-height: 1.65; }
+    .roles { margin-top: 48px; padding: 28px; background: var(--sky); border: 1px solid #bfdbfe; }
+    .roles ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 0; list-style: none; }
+    .roles li { color: var(--muted); line-height: 1.6; }
+    .roles strong { display: block; color: var(--ink); margin-bottom: 5px; }
+    footer { padding: 24px 7vw; border-top: 1px solid var(--line); color: var(--muted); font: .78rem Arial, sans-serif; }
+    @media (max-width: 720px) {
+      header { padding: 22px 24px 64px; }
+      .hero { margin-top: 58px; }
+      main { padding: 0 16px 56px; }
+      .grid, .roles ul { grid-template-columns: 1fr; }
+      .intro { box-shadow: 6px 6px 0 var(--yellow); }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav>
+        <div class="brand">NAGAR DRISHTI</div>
+        <a href="/">RETURN TO LOGIN</a>
+      </nav>
+      <div class="hero">
+        <div class="eyebrow">CIVIC INTELLIGENCE PLATFORM</div>
+        <h1>See the city clearly. Respond together.</h1>
+        <p>Nagar Drishti connects citizen voices with the people responsible for making neighborhoods safer, cleaner, and easier to live in.</p>
+      </div>
+    </header>
+    <main>
+      <section class="intro">
+        <h2>What is Nagar Drishti?</h2>
+        <p>Nagar Drishti is a civic issue reporting and incident intelligence platform. Citizens can report problems such as water leaks, potholes, broken streetlights, and overflowing waste. The system organizes each report so municipal teams can understand what is happening and act faster.</p>
+      </section>
+      <section class="grid">
+        <article>
+          <h2>Report</h2>
+          <p>Citizens submit a description, location, and optional evidence through the public complaint portal.</p>
+        </article>
+        <article>
+          <h2>Understand</h2>
+          <p>AI extracts the issue type, department, priority, location, and a concise summary from each complaint.</p>
+        </article>
+        <article>
+          <h2>Coordinate</h2>
+          <p>Related reports are grouped into incidents so officials can work from one clear operational record.</p>
+        </article>
+      </section>
+      <section class="roles">
+        <h2>Three connected portals</h2>
+        <ul>
+          <li><strong>Citizen</strong>Report and follow civic problems.</li>
+          <li><strong>Department Official</strong>Review incidents and coordinate responses.</li>
+          <li><strong>Technology Admin</strong>Monitor the platform and its intelligence services.</li>
+        </ul>
+      </section>
+    </main>
+    <footer>Nagar Drishti | Civic issue detection and response</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "1070d320827ade1f",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f448abc60afcafe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d972461546f3f439",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Untitled 1.base",
+                "viewName": "Table"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled 1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c0c5b29ead93be4f",
+    "type": "split",
+    "children": [
+      {
+        "id": "053ecae20ad96c88",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "279123e2e13fd4e4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b9958719487b122b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6996d8bdb520a763",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "d001796fcbe52763",
+    "type": "split",
+    "children": [
+      {
+        "id": "a552f2ef517d0425",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1544ab6b10e30953",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "codebase/03_AI_PIPELINE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 03_AI_PIPELINE"
+            }
+          },
+          {
+            "id": "1b5397b7ff71ff67",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "codebase/03_AI_PIPELINE.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 03_AI_PIPELINE"
+            }
+          },
+          {
+            "id": "1e5ad2be742c62d9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6dd457ab35f23884",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "23fc9efba8833c11",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "codebase/03_AI_PIPELINE.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 03_AI_PIPELINE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d972461546f3f439",
+  "lastOpenFiles": [
+    "Untitled.base",
+    "Untitled 1.base",
+    "Untitled.md",
+    "codebase/03_AI_PIPELINE.md",
+    "codebase/02_ARCHITECTURE.md",
+    "codebase/01_PROJECT_OVERVIEW.md",
+    "codebase/00_READ_FIRST.md",
+    "codebase/20_FUTURE_ROADMAP.md",
+    "codebase/19_PRODUCTION_HARDENING.md",
+    "codebase/18_DEVELOPMENT_WORKFLOW.md",
+    "codebase/17_DESIGN_DECISIONS.md",
+    "codebase/16_DEPENDENCY_GRAPH.md",
+    "codebase/15_ERROR_HANDLING.md",
+    "codebase/14_REPOSITORIES_PATTERN.md",
+    "codebase/13_ASYNC_PROCESSING.md",
+    "codebase/12_IMAGE_VALIDATION.md",
+    "codebase/11_CORRELATION_TRACKING.md",
+    "codebase/10_RATE_LIMITING.md",
+    "codebase/09_SECURITY_MODEL.md",
+    "codebase/08_API_REFERENCE.md",
+    "codebase/07_VECTOR_STORE_SCHEMA.md",
+    "codebase/06_DATABASE_SCHEMA.md",
+    "codebase/05_FILE_INDEX.md",
+    "codebase/04_DECISION_ENGINE.md"
+  ]
+}
